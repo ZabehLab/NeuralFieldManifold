@@ -27,13 +27,13 @@ html_sidebars = {
     "getting_started": ["installation-nav.html"],
     "**": ["sidebar-nav-bs.html"],
 }
-html_baseurl = "https://erfanzabeh.github.io/NeuralFieldManifold/"
+html_baseurl = "https://zabehlab.github.io/NeuralFieldManifold/"
 html_theme_options = {
     "show_toc_level": 2,
     "show_nav_level": 2,
     "navigation_with_keys": True,
     "logo": {"alt_text": "Neural Field Manifold - Home"},
-    "github_url": "https://github.com/erfanzabeh/NeuralFieldManifold",
+    "github_url": "https://github.com/ZabehLab/NeuralFieldManifold",
     "navbar_start": ["navbar-logo"],
     "navbar_end": ["navbar-icon-links"],
     "footer_start": ["copyright"],

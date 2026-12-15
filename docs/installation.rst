@@ -9,14 +9,13 @@ SciPy, and PyTorch.
 
    getting_started
 
-The PyPI release is forthcoming. Install the current package from GitHub.
 
 Install from GitHub
 -------------------
 
 .. code-block:: sh
 
-   python -m pip install "neuralfieldmanifold @ git+https://github.com/erfanzabeh/NeuralFieldManifold.git@main"
+   python -m pip install "neuralfieldmanifold @ git+https://github.com/ZabehLab/NeuralFieldManifold.git@main"
 
 Optional Dependencies
 ---------------------
@@ -26,13 +25,13 @@ complete notebook environment:
 
 .. code-block:: sh
 
-   python -m pip install "neuralfieldmanifold[tutorials] @ git+https://github.com/erfanzabeh/NeuralFieldManifold.git@main"
+   python -m pip install "neuralfieldmanifold[tutorials] @ git+https://github.com/ZabehLab/NeuralFieldManifold.git@main"
 
 For an editable installation:
 
 .. code-block:: sh
 
-   git clone https://github.com/erfanzabeh/NeuralFieldManifold.git
+   git clone https://github.com/ZabehLab/NeuralFieldManifold.git
    cd NeuralFieldManifold
    python -m pip install -e ".[tutorials]"
 

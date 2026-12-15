@@ -1,15 +1,14 @@
-<p align="center"><img src="https://raw.githubusercontent.com/erfanzabeh/NeuralFieldManifold/main/docs/_static/branding/nfm-stacked-red.svg" alt="Neural Field Manifold" width="420"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ZabehLab/NeuralFieldManifold/main/docs/_static/branding/nfm-stacked-red.svg" alt="Neural Field Manifold" width="420"></p>
 <p align="center"><em>Recover low-dimensional manifold geometry from noisy, autocorrelated time series</em></p>
 
 <p align="center">
-  <a href="https://erfanzabeh.github.io/NeuralFieldManifold/installation.html"><img alt="PyPI: XXXX (forthcoming)" src="https://img.shields.io/badge/PyPI-XXXX-3775A9?logo=pypi&logoColor=white"></a>
-  <a href="https://erfanzabeh.github.io/NeuralFieldManifold/installation.html"><img alt="Python 3.10 or later" src="https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white"></a>
-  <a href="https://erfanzabeh.github.io/NeuralFieldManifold/citation.html"><img alt="NeurIPS 2026 paper" src="https://img.shields.io/badge/NeurIPS-2026-68478D.svg"></a>
-  <a href="https://erfanzabeh.github.io/NeuralFieldManifold/citation.html"><img alt="arXiv: XXXX (forthcoming)" src="https://img.shields.io/badge/arXiv-XXXX-B31B1B?logo=arxiv&logoColor=white"></a>
-  <a href="https://github.com/erfanzabeh/NeuralFieldManifold/actions/workflows/docs.yml"><img alt="Documentation" src="https://img.shields.io/github/actions/workflow/status/erfanzabeh/NeuralFieldManifold/docs.yml?branch=main&label=Documentation&logo=github"></a>
-  <a href="https://github.com/erfanzabeh/NeuralFieldManifold/actions/workflows/build.yml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/erfanzabeh/NeuralFieldManifold/build.yml?branch=main&label=Build&logo=github"></a>
-  <a href="https://github.com/erfanzabeh/NeuralFieldManifold/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/erfanzabeh/NeuralFieldManifold"></a>
-  <a href="https://github.com/erfanzabeh/NeuralFieldManifold/issues"><img alt="Open issues" src="https://img.shields.io/github/issues/erfanzabeh/NeuralFieldManifold"></a>
+  <a href="https://zabehlab.github.io/NeuralFieldManifold/installation.html"><img alt="Python 3.10 or later" src="https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white"></a>
+  <a href="https://zabehlab.github.io/NeuralFieldManifold/citation.html"><img alt="Accepted at NeurIPS 2026" src="https://img.shields.io/badge/NeurIPS%202026-Accepted-68478D.svg"></a>
+  <a href="https://www.biorxiv.org/content/10.64898/2026.10.28.762631v1.abstract"><img alt="bioRxiv preprint" src="https://img.shields.io/badge/bioRxiv-762631-B31B1B.svg"></a>
+  <a href="https://github.com/ZabehLab/NeuralFieldManifold/actions/workflows/docs.yml"><img alt="Documentation" src="https://img.shields.io/github/actions/workflow/status/ZabehLab/NeuralFieldManifold/docs.yml?branch=main&label=Documentation&logo=github"></a>
+  <a href="https://github.com/ZabehLab/NeuralFieldManifold/actions/workflows/build.yml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/ZabehLab/NeuralFieldManifold/build.yml?branch=main&label=Build&logo=github"></a>
+  <a href="https://github.com/ZabehLab/NeuralFieldManifold/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/ZabehLab/NeuralFieldManifold"></a>
+  <a href="https://github.com/ZabehLab/NeuralFieldManifold/issues"><img alt="Open issues" src="https://img.shields.io/github/issues/ZabehLab/NeuralFieldManifold"></a>
 </p>
 
 ## Overview
@@ -30,7 +29,7 @@ autoregressive order and time-varying coefficients. NumPy and SciPy tools
 support classical AR models, synthetic dynamical systems, and geometric fits.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/erfanzabeh/NeuralFieldManifold/main/docs/_static/overview.jpg" alt="From oscillatory signals to delay-coordinate geometry" width="90%">
+  <img src="https://raw.githubusercontent.com/ZabehLab/NeuralFieldManifold/main/docs/_static/overview.jpg" alt="From oscillatory signals to delay-coordinate geometry" width="90%">
 </p>
 
 ## Installation
@@ -38,13 +37,13 @@ support classical AR models, synthetic dynamical systems, and geometric fits.
 Requires Python 3.10 or later. Install from GitHub:
 
 ```sh
-python -m pip install "neuralfieldmanifold @ git+https://github.com/erfanzabeh/NeuralFieldManifold.git@main"
+python -m pip install "neuralfieldmanifold @ git+https://github.com/ZabehLab/NeuralFieldManifold.git@main"
 ```
 
 For plotting and the tutorial notebooks:
 
 ```sh
-python -m pip install "neuralfieldmanifold[tutorials] @ git+https://github.com/erfanzabeh/NeuralFieldManifold.git@main"
+python -m pip install "neuralfieldmanifold[tutorials] @ git+https://github.com/ZabehLab/NeuralFieldManifold.git@main"
 ```
 
 ## Quick Start
@@ -84,11 +83,11 @@ reconstruction, supervised order selection, target-power regularization, and
 temporal smoothness.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/erfanzabeh/NeuralFieldManifold/main/docs/_static/arch.jpg" alt="DeepLagField order-selection and dynamics networks" width="90%">
+  <img src="https://raw.githubusercontent.com/ZabehLab/NeuralFieldManifold/main/docs/_static/arch.jpg" alt="DeepLagField order-selection and dynamics networks" width="90%">
   <br><sub>The order block selects the active autoregressive lags. Conditioned on that selection, the dynamics block estimates time-varying coefficients that reconstruct the signal from its lag history.</sub>
 </p>
 
-The [DeepLagField tutorial](https://erfanzabeh.github.io/NeuralFieldManifold/tutorials/model.html)
+The [DeepLagField tutorial](https://zabehlab.github.io/NeuralFieldManifold/tutorials/model.html)
 covers dataset generation, training, evaluation, and coefficient recovery.
 
 ### Synthetic Dynamics
@@ -119,15 +118,15 @@ weights before interpreting its predicted coefficients or order.
 
 | Tutorial | Topics |
 |---|---|
-| [Monkey V1 LFP](https://erfanzabeh.github.io/NeuralFieldManifold/tutorials/monkey.html) | Filtering, AR prediction, and delay geometry |
-| [Mice Hippocampus EEG](https://erfanzabeh.github.io/NeuralFieldManifold/tutorials/mouse.html) | Reconstruction, residual diagnostics, window and delay sweeps |
-| [Mice Hippocampus LFP](https://erfanzabeh.github.io/NeuralFieldManifold/tutorials/mouse_lfp.html) | Signal processing, prediction, and multichannel comparison |
-| [Intrinsic vs. embedding dimensionality](https://erfanzabeh.github.io/NeuralFieldManifold/tutorials/intrinsic_extrinsic.html) | PCA, AR roots, colored noise, and nonstationarity |
-| [Intrinsic manifold reconstruction](https://erfanzabeh.github.io/NeuralFieldManifold/tutorials/simulations.html) | Lorenz dynamics, AR order selection, and threshold AR |
-| [DeepLagField](https://erfanzabeh.github.io/NeuralFieldManifold/tutorials/model.html) | Schedule families, training, order classification, and coefficient recovery |
-| [Volume conduction](https://erfanzabeh.github.io/NeuralFieldManifold/tutorials/volume_conduction_manifold.html) | Source mixing, spatial consistency, and real-data comparisons |
+| [Monkey V1 LFP](https://zabehlab.github.io/NeuralFieldManifold/tutorials/monkey.html) | Filtering, AR prediction, and delay geometry |
+| [Mice Hippocampus EEG](https://zabehlab.github.io/NeuralFieldManifold/tutorials/mouse.html) | Reconstruction, residual diagnostics, window and delay sweeps |
+| [Mice Hippocampus LFP](https://zabehlab.github.io/NeuralFieldManifold/tutorials/mouse_lfp.html) | Signal processing, prediction, and multichannel comparison |
+| [Intrinsic vs. embedding dimensionality](https://zabehlab.github.io/NeuralFieldManifold/tutorials/intrinsic_extrinsic.html) | PCA, AR roots, colored noise, and nonstationarity |
+| [Intrinsic manifold reconstruction](https://zabehlab.github.io/NeuralFieldManifold/tutorials/simulations.html) | Lorenz dynamics, AR order selection, and threshold AR |
+| [DeepLagField](https://zabehlab.github.io/NeuralFieldManifold/tutorials/model.html) | Schedule families, training, order classification, and coefficient recovery |
+| [Volume conduction](https://zabehlab.github.io/NeuralFieldManifold/tutorials/volume_conduction_manifold.html) | Source mixing, spatial consistency, and real-data comparisons |
 
-The [tutorial library](https://erfanzabeh.github.io/NeuralFieldManifold/tutorials/index.html) also
+The [tutorial library](https://zabehlab.github.io/NeuralFieldManifold/tutorials/index.html) also
 lists an upcoming tutorial on DeepLagField fine-tuning.
 
 ## Package Structure
@@ -143,30 +142,30 @@ lists an upcoming tutorial on DeepLagField fine-tuning.
 | `simulation` | AR and time-varying AR signals, dynamical systems, and noise |
 | `plotting` | Trajectories, training histories, and coefficient comparisons |
 
-The [API reference](https://erfanzabeh.github.io/NeuralFieldManifold/api.html)
+The [API reference](https://zabehlab.github.io/NeuralFieldManifold/api.html)
 documents parameters, array shapes, and returned results.
 
 ## Gallery
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/erfanzabeh/NeuralFieldManifold/main/docs/_static/monkey.jpg" alt="Monkey LFP delay geometry and reconstruction" width="100%">
+  <img src="https://raw.githubusercontent.com/ZabehLab/NeuralFieldManifold/main/docs/_static/monkey.jpg" alt="Monkey LFP delay geometry and reconstruction" width="100%">
   <br><sub>Monkey LFP reconstruction</sub>
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/erfanzabeh/NeuralFieldManifold/main/docs/_static/mouse1.jpg" alt="Mouse neural recording delay geometry and reconstruction" width="100%">
+  <img src="https://raw.githubusercontent.com/ZabehLab/NeuralFieldManifold/main/docs/_static/mouse1.jpg" alt="Mouse neural recording delay geometry and reconstruction" width="100%">
   <br><sub>Mouse neural recording reconstruction</sub>
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/erfanzabeh/NeuralFieldManifold/main/docs/_static/mouse2.jpg" alt="Mouse neural recording low-frequency reconstruction" width="100%">
+  <img src="https://raw.githubusercontent.com/ZabehLab/NeuralFieldManifold/main/docs/_static/mouse2.jpg" alt="Mouse neural recording low-frequency reconstruction" width="100%">
   <br><sub>Low-frequency reconstruction</sub>
 </p>
 
 ## Documentation and Support
 
-See the [user guide](https://erfanzabeh.github.io/NeuralFieldManifold/getting_started.html)
-and [API reference](https://erfanzabeh.github.io/NeuralFieldManifold/api.html).
-Report bugs or request features in [GitHub Issues](https://github.com/erfanzabeh/NeuralFieldManifold/issues).
-Development instructions are in [CONTRIBUTING.md](https://github.com/erfanzabeh/NeuralFieldManifold/blob/main/CONTRIBUTING.md).
+See the [user guide](https://zabehlab.github.io/NeuralFieldManifold/getting_started.html)
+and [API reference](https://zabehlab.github.io/NeuralFieldManifold/api.html).
+Report bugs or request features in [GitHub Issues](https://github.com/ZabehLab/NeuralFieldManifold/issues).
+Development instructions are in [CONTRIBUTING.md](https://github.com/ZabehLab/NeuralFieldManifold/blob/main/CONTRIBUTING.md).
 
 ## Citation
 
@@ -174,7 +173,7 @@ If you use this package in your research, please cite:
 
 ```bibtex
 @inproceedings{fallah2026neuralfieldmanifold,
-  title     = {{NeuralFieldManifold}: Reconstruction of {LFP} Manifold with Lag Embedding},
+  title     = {{NeuralFieldManifold}: Uncovering the Manifold Geometry of Local Field Potentials},
   author    = {Fallah, Kasra and Chen, Haoyu Novak and Singha, Rudramani and Kong, Eunji and Turi, Gergely and Losonczy, Attila and Zabeh, Erfan},
   booktitle = {Advances in Neural Information Processing Systems},
   year      = {2026},
@@ -183,10 +182,10 @@ If you use this package in your research, please cite:
 
 ## Contributors
 
-<a href="https://github.com/erfanzabeh/NeuralFieldManifold/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=erfanzabeh/NeuralFieldManifold" alt="Contributors">
+<a href="https://github.com/ZabehLab/NeuralFieldManifold/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=ZabehLab/NeuralFieldManifold" alt="Contributors">
 </a>
 
 ## License
 
-Released under the [MIT license](https://github.com/erfanzabeh/NeuralFieldManifold/blob/main/LICENSE).
+Released under the [MIT license](https://github.com/ZabehLab/NeuralFieldManifold/blob/main/LICENSE).
