@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://zabehlab.github.io/NeuralFieldManifold/installation.html"><img alt="Python 3.10 or later" src="https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white"></a>
-  <a href="https://zabehlab.github.io/NeuralFieldManifold/citation.html"><img alt="Accepted at NeurIPS 2026" src="https://img.shields.io/badge/NeurIPS%202026-Accepted-68478D.svg"></a>
+  <a href="https://zabehlab.github.io/NeuralFieldManifold/citation.html"><img alt="NeurIPS 2026 paper" src="https://img.shields.io/badge/NeurIPS-2026-68478D.svg"></a>
   <a href="https://www.biorxiv.org/content/10.64898/2026.10.28.762631v1.abstract"><img alt="bioRxiv preprint" src="https://img.shields.io/badge/bioRxiv-762631-B31B1B.svg"></a>
   <a href="https://github.com/ZabehLab/NeuralFieldManifold/actions/workflows/docs.yml"><img alt="Documentation" src="https://img.shields.io/github/actions/workflow/status/ZabehLab/NeuralFieldManifold/docs.yml?branch=main&label=Documentation&logo=github"></a>
   <a href="https://github.com/ZabehLab/NeuralFieldManifold/actions/workflows/build.yml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/ZabehLab/NeuralFieldManifold/build.yml?branch=main&label=Build&logo=github"></a>
